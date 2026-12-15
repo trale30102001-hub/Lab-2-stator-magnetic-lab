@@ -1,0 +1,8 @@
+frequency_Hz = 30.0
+held_out_run = 3
+julia_version = "1.10.10"
+
+[sha256]
+"cycle_run_3.csv" = "bab05deb46b2e19708aa709bf4d5004212af68f116aedc8e5f56aa9093a0e8b2"
+"material.toml" = "bf5728da8ad6598b04ce44c892899ee53f6a9de5d823d5fc58bf191e0e6eef22"
+"solver.jl" = "3716bfd030e552d167591f18fbe10503892d93486adc093d0b15ac8f998ffd03"

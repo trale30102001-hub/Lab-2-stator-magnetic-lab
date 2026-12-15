@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="DejaVu Sans" fill="#111827">
+<text x="595" y="42" text-anchor="middle" font-size="27">f=30.0 Hz | held-out run 3 | C4</text>
+<path d="M 230.0 90.0 V 585.0 M 230.0 585.0 H 1040.0" stroke="#dfe4ea" fill="none"/>
+<text x="230.0" y="620" text-anchor="middle" font-size="21">-2.667</text>
+<text x="215.0" y="592.0" text-anchor="end" font-size="21">-1.361</text>
+<path d="M 392.0 90.0 V 585.0 M 230.0 486.0 H 1040.0" stroke="#dfe4ea" fill="none"/>
+<text x="392.0" y="620" text-anchor="middle" font-size="21">5.333</text>
+<text x="215.0" y="493.0" text-anchor="end" font-size="21">-0.7977</text>
+<path d="M 554.0 90.0 V 585.0 M 230.0 387.0 H 1040.0" stroke="#dfe4ea" fill="none"/>
+<text x="554.0" y="620" text-anchor="middle" font-size="21">13.33</text>
+<text x="215.0" y="394.0" text-anchor="end" font-size="21">-0.2346</text>
+<path d="M 716.0 90.0 V 585.0 M 230.0 288.0 H 1040.0" stroke="#dfe4ea" fill="none"/>
+<text x="716.0" y="620" text-anchor="middle" font-size="21">21.33</text>
+<text x="215.0" y="295.0" text-anchor="end" font-size="21">0.3285</text>
+<path d="M 878.0 90.0 V 585.0 M 230.0 189.0 H 1040.0" stroke="#dfe4ea" fill="none"/>
+<text x="878.0" y="620" text-anchor="middle" font-size="21">29.33</text>
+<text x="215.0" y="196.0" text-anchor="end" font-size="21">0.8915</text>
+<path d="M 1040.0 90.0 V 585.0 M 230.0 90.0 H 1040.0" stroke="#dfe4ea" fill="none"/>
+<text x="1040.0" y="620" text-anchor="middle" font-size="21">37.33</text>
+<text x="215.0" y="97.0" text-anchor="end" font-size="21">1.455</text>
+<path d="M 284.0 90.0 V 585.0" stroke="#a4afbd" stroke-dasharray="6 5"/>
+<path d="M 230.0 345.75 H 1040.0" stroke="#a4afbd" stroke-dasharray="6 5"/>
+<path d="M 230.0 90.0 V 585.0 H 1040.0" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="284.000,374.787 305.094,424.464 326.188,471.950 347.281,511.794 368.375,538.665 389.469,550.586 410.562,552.000 431.656,549.390 452.750,544.554 473.844,536.313 494.937,523.126 516.031,503.964 537.125,478.290 558.219,446.223 579.312,408.335 600.406,364.987 621.500,317.207 642.594,267.762 663.688,220.526 684.781,180.685 705.875,153.581 726.969,141.263 748.062,139.500 769.156,141.972 790.250,146.592 811.344,154.667 832.438,167.722 853.531,186.958 874.625,212.716 895.719,244.830 916.812,282.930 937.906,326.623 959.000,374.787" fill="none" stroke="#1769aa" stroke-width="2"/>
+<path d="M 255.0 106 H 300.0" stroke="#1769aa" stroke-width="3"/>
+<text x="312.0" y="113" font-size="21">held-out experiment</text>
+<polyline points="284.000,351.492 305.094,385.539 326.188,427.798 347.281,487.012 368.375,527.899 389.469,538.131 410.562,538.913 431.656,538.085 452.750,533.935 473.844,525.943 494.937,512.799 516.031,487.117 537.125,447.955 558.219,401.079 579.312,354.126 600.406,312.678 621.500,275.170 642.594,239.488 663.688,198.545 684.781,170.236 705.875,158.176 726.969,153.194 748.062,152.587 769.156,153.405 790.250,156.804 811.344,162.369 832.438,170.596 853.531,183.551 874.625,208.487 895.719,244.476 916.812,283.049 937.906,318.639 959.000,351.492" fill="none" stroke="#b85a16" stroke-width="2" stroke-dasharray="9 5"/>
+<path d="M 255.0 136 H 300.0" stroke="#b85a16" stroke-width="3" stroke-dasharray="9 5"/>
+<text x="312.0" y="143" font-size="21">Gridap model</text>
+<text x="595" y="665" text-anchor="middle" font-size="27">t, ms</text>
+<text transform="translate(35 340) rotate(-90)" text-anchor="middle" font-size="27">B, T</text>
+<text x="595" y="707" text-anchor="middle" font-size="19"></text>
+</g></svg>

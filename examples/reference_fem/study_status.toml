@@ -1,0 +1,12 @@
+local_field_experiment_available = false
+physical_accuracy_certified = false
+
+[C3]
+has_local_field_comparison = true
+has_mesh_comparison = true
+has_time_comparison = true
+
+[C4]
+has_local_field_comparison = false
+has_mesh_comparison = false
+has_time_comparison = false

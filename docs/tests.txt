@@ -1,0 +1,9 @@
+Test Summary:                                  | Pass  Total  Time
+Physical identities, units and frequency input |   24     24  2.2s
+Test Summary:                       | Pass  Total  Time
+Interpolation refuses extrapolation |    3      3  0.2s
+PROCESSED f=40.0 Hz run=1 samples=1201
+Test Summary:                                     | Pass  Total  Time
+MAT round trip, current units and guarded outputs |    7      7  5.6s
+Test Summary:                   | Pass  Total  Time
+Single-mode plots remain finite |    2      2  0.0s

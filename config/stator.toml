@@ -1,0 +1,29 @@
+# Verify these sample parameters and every measurement-chain gain before use.
+# Frequency is required separately with --frequency; no frequency is assumed.
+[geometry]
+outer_diameter_mm = 490.0
+slot_base_diameter_mm = 401.5
+bore_diameter_mm = 330.0
+steel_stack_mm = 2.0
+[windings]
+excitation_turns = 672
+pickup_C3_turns = 5
+pickup_C4_turns = 5
+excitation_resistance_ohm = 2.2
+[channels]
+time_scale_to_seconds = 1.0
+# A physical gain of 1 means exported data are already in the stated SI units.
+# Avoid applying the oscilloscope probe correction a second time.
+C1_physical_gain = 1.0
+C2_physical_gain = 1.0
+C3_physical_gain = 1.0
+C4_physical_gain = 1.0
+C1_polarity = 1
+C2_polarity = 1
+C3_polarity = 1
+C4_polarity = 1
+# Used ONLY if the original C2 Vertical_unit is V. Ignored for C2 already in A.
+# Fill from the verified sensor setting, do not infer from waveform agreement.
+current_sensitivity_V_per_A = 0.0
+
+pickup_signals_are_induced_voltages = true

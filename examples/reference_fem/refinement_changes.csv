@@ -1,0 +1,11 @@
+channel,refinement,mesh_from,mesh_to,nt_from,nt_to,metric,relative_change_pct
+3,mesh,coarse,medium,64,64,Bm_model_T,0.041347412857467104
+3,mesh,coarse,medium,64,64,Pmodel_W,0.5824561860469628
+3,mesh,medium,fine,64,64,Bm_model_T,0.05046191584817117
+3,mesh,medium,fine,64,64,Pmodel_W,0.05686036353762692
+3,time,fine,fine,64,128,Bm_model_T,0.1296756022516111
+3,time,fine,fine,64,128,Pmodel_W,0.7254456880298669
+3,local_field,coarse,medium,64,64,vector_B_NRMSE,5.001298176401294
+3,local_field,coarse,fine,64,64,vector_B_NRMSE,3.5437362350438297
+3,local_field,medium,fine,64,64,vector_B_NRMSE,4.078911567248804
+3,local_field,fine,fine,64,128,vector_B_NRMSE,0.7009912975378494

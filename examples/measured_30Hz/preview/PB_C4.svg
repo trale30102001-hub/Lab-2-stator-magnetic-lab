@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="DejaVu Sans" fill="#111827">
+<text x="595" y="42" text-anchor="middle" font-size="27">PB | f=30.0 Hz</text>
+<path d="M 230.0 90.0 V 585.0 M 230.0 585.0 H 1040.0" stroke="#dfe4ea" fill="none"/>
+<text x="230.0" y="620" text-anchor="middle" font-size="21">0.2335</text>
+<text x="215.0" y="592.0" text-anchor="end" font-size="21">0</text>
+<path d="M 392.0 90.0 V 585.0 M 230.0 486.0 H 1040.0" stroke="#dfe4ea" fill="none"/>
+<text x="392.0" y="620" text-anchor="middle" font-size="21">0.4903</text>
+<text x="215.0" y="493.0" text-anchor="end" font-size="21">0.3678</text>
+<path d="M 554.0 90.0 V 585.0 M 230.0 387.0 H 1040.0" stroke="#dfe4ea" fill="none"/>
+<text x="554.0" y="620" text-anchor="middle" font-size="21">0.7472</text>
+<text x="215.0" y="394.0" text-anchor="end" font-size="21">0.7356</text>
+<path d="M 716.0 90.0 V 585.0 M 230.0 288.0 H 1040.0" stroke="#dfe4ea" fill="none"/>
+<text x="716.0" y="620" text-anchor="middle" font-size="21">1.004</text>
+<text x="215.0" y="295.0" text-anchor="end" font-size="21">1.103</text>
+<path d="M 878.0 90.0 V 585.0 M 230.0 189.0 H 1040.0" stroke="#dfe4ea" fill="none"/>
+<text x="878.0" y="620" text-anchor="middle" font-size="21">1.261</text>
+<text x="215.0" y="196.0" text-anchor="end" font-size="21">1.471</text>
+<path d="M 1040.0 90.0 V 585.0 M 230.0 90.0 H 1040.0" stroke="#dfe4ea" fill="none"/>
+<text x="1040.0" y="620" text-anchor="middle" font-size="21">1.518</text>
+<text x="215.0" y="97.0" text-anchor="end" font-size="21">1.839</text>
+<path d="M 230.0 90.0 V 585.0 H 1040.0" fill="none" stroke="#222" stroke-width="1.5"/>
+<polyline points="284.000,557.808 487.957,499.133 823.240,337.363 932.775,206.436 959.000,140.122" fill="none" stroke="#1769aa" stroke-width="2"/>
+<circle cx="284.0" cy="557.8078503625725" r="5" fill="#1769aa"/>
+<text x="296.0" y="547.8078503625725" font-size="23">5</text>
+<circle cx="487.95691857964414" cy="499.1331049500458" r="5" fill="#1769aa"/>
+<text x="499.95691857964414" y="489.1331049500458" font-size="23">4</text>
+<circle cx="823.2402564433858" cy="337.3627482388429" r="5" fill="#1769aa"/>
+<text x="835.2402564433858" y="327.3627482388429" font-size="23">3</text>
+<circle cx="932.7750610374309" cy="206.4359027234438" r="5" fill="#1769aa"/>
+<text x="944.7750610374309" y="196.4359027234438" font-size="23">2</text>
+<circle cx="959.0" cy="140.1222696817042" r="5" fill="#1769aa"/>
+<text x="971.0" y="130.1222696817042" font-size="23">1</text>
+<path d="M 255.0 106 H 300.0" stroke="#1769aa" stroke-width="3"/>
+<text x="312.0" y="113" font-size="21">C4 | f=30.0 Hz</text>
+<text x="595" y="665" text-anchor="middle" font-size="27">Bm, T</text>
+<text transform="translate(35 340) rotate(-90)" text-anchor="middle" font-size="27">P, W</text>
+<text x="595" y="707" text-anchor="middle" font-size="19"></text>
+</g></svg>

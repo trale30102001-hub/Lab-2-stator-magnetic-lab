@@ -1,0 +1,34 @@
+calibration_runs = [1, 2, 4, 5]
+config_sha256 = "087d4534eef0173f83450765ce208dc95f175f03e6961ad961c3ced4cf1f20c6"
+frequency_Hz = 30.0
+harmonics = 15
+held_out_run = 3
+law = "H=a1*B+a3*|B|^2*B+a7*|B|^6*B+a15*|B|^14*B+Hc*tanh(dBdt/5)+eta*dBdt"
+
+[C3]
+calibration_max_abs_B_T = 1.4171185012523788
+coefficients = [66.68943086653813, 0.0, 0.0, 3.7332127081124105, 22.87479308229443, 0.13331503444085055]
+fit_H_rmse_Am = 33.84731246252618
+
+[C4]
+calibration_max_abs_B_T = 1.3936850192293924
+coefficients = [64.4439663747457, 0.0, 0.0, 4.742960139573552, 23.34362249910569, 0.1325325518348425]
+fit_H_rmse_Am = 34.943853750429355
+
+[calibration_cycle_sha256]
+1 = "496b9ede72b3c0535bd89eb99474c25a3c5b8ec52d949d42535ca82484328eb7"
+2 = "3362c896a58f94a5f7390e61890ead661e90e4c5eb5c5ad11a6d205a305e9c85"
+4 = "495cf68ec50e12895fbb598f0f734f38c8abe4c4a8d51d15b2a310d100301b3d"
+5 = "124fa36d0ec85082a7e6f2e62211c52890b1d7030ec21080e449071f54bc43ab"
+
+[geometry]
+bore_diameter_mm = 330.0
+outer_diameter_mm = 490.0
+slot_base_diameter_mm = 401.5
+steel_stack_mm = 2.0
+
+[windings]
+excitation_resistance_ohm = 2.2
+excitation_turns = 672
+pickup_C3_turns = 5
+pickup_C4_turns = 5

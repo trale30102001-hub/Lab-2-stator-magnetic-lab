@@ -1,0 +1,8 @@
+code_version = "1.0.0"
+example_note = "4097 selected samples/cycle; original summary remains full-resolution."
+frequency_Hz = 30.0
+input_directory = "Original AKIP MAT files (not bundled)"
+julia_version = "1.10.10"
+note = "Voltage mean removed, current mean retained; no phase or amplitude fit"
+period_rule = "central nominal period; interpolated boundaries"
+runs = 5

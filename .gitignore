@@ -1,0 +1,5 @@
+/results/
+/raw/
+*.log
+.DS_Store
+Thumbs.db
